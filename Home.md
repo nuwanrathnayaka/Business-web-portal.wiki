@@ -4,3 +4,8 @@ android firebase sample
 
 https://www.youtube.com/watch?v=YVu_xSzn2u0&index=2&list=PLGCjwl1RrtcTXrWuRTa59RyRmQ4OedWrt
 youtube tutorial
+
+https://www.youtube.com/watch?v=ZmgncLHk_s4
+firebase image upload
+
+https://github.com/zetbaitsu/Compressor android image compressing tool
